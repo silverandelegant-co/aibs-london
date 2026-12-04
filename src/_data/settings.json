@@ -21,7 +21,7 @@
   "form_label_org": "Company or project",
   "form_label_context": "What would you like to explore?",
   "trust_label": "Recognition",
-  "trust_title": "Work that has been seen",
+  "trust_title": "Selected recognition",
   "approach_label": "Approach",
   "approach_title": "Ways of Working",
   "contact_label": "Contact",
@@ -33,5 +33,6 @@
   "success_title": "Thank you.",
   "success_text": "Your message has arrived. You will hear from us within three working days.",
   "error_title": "Your message could not be sent. Please try again.",
-  "error_text": "Something went wrong."
+  "error_text": "Something went wrong.",
+  "body": ""
 }
