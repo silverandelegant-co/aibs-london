@@ -1,17 +1,21 @@
 {
   "services": [
     {
-      "title": "Visual Systems & Brand Identity",
-      "description": "Bespoke visual systems for products and campaigns. We govern the exact bridge between digital concepts and physical reality, ensuring your brand's aesthetic remains uncompromising."
+      "title": "Brand Advisory",
+      "description": "One-to-one guidance for founders using AI to shape their brand: its positioning, its voice and the way it is seen. The work begins with what makes the business particular, and the tools follow."
     },
     {
-      "title": "Brand Intelligence & Operational Frameworks",
-      "description": "We design the core rules and operational logic for your brand's AI integration. Your identity dictates the technology, not the reverse",
+      "title": "Seminars",
+      "description": "Online sessions on building a brand with AI, from first ideas to a consistent visual and written presence. Designed for founders and independent makers, with no technical background needed.",
       "tooltip": "measured by comparing key dimensions and material properties between the physical piece and its AI-generated representation."
     },
     {
-      "title": "Strategic AI Integration",
-      "description": "We design bespoke AI deployment frameworks aligned precisely with your operational logic. Ensuring technology serves the brand without compromising its unique voice."
+      "title": "Private Sessions",
+      "description": "Individual lessons at your own pace, for those who want to use AI confidently and with judgement in their own work."
+    },
+    {
+      "title": "Talks and Guest Lectures",
+      "description": "Talks for universities, organisations and creative communities on taste, visual culture and the place of human judgement in AI."
     }
   ]
 }
