@@ -1,12 +1,16 @@
 {
   "cards": [
     {
-      "title": "The Laboratory.",
-      "text": "AI Business Studio London was not built on theory. It was engineered inside SILVER & ELEGANT—a luxury brand operating as our live laboratory. Every framework we deploy is first tested against strict operational constraints."
+      "title": "Tested in Practice",
+      "text": "The studio's methods were developed while building SILVER & ELEGANT, an independent jewellery brand. Each approach was tried on a real business, with real products and real customers, before it was offered to others."
     },
     {
-      "title": "The Physical Fidelity Protocol",
-      "text": "This proprietary protocol governs the exact transition from generated visual to physical object. It ensures absolute structural accuracy between the initial AI framework and the final execution."
+      "title": "Honest Images",
+      "text": "When images are created with AI, each one is checked against the real product for scale, form and colour. An image may set the scene, but it should never misrepresent what a customer will receive."
+    },
+    {
+      "title": "Writing and Research",
+      "text": "The studio's thinking is shared openly in essays on taste, visual culture and the place of human judgement in AI, including pieces published through the RSA."
     }
   ]
 }
