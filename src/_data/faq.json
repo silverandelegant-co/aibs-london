@@ -1,14 +1,30 @@
 {
-  "label": "Parameters",
-  "heading": "Operating Parameters",
+  "label": "Questions",
+  "heading": "Frequently Asked Questions",
   "items": [
     {
-      "question": "How does the \"by invitation only\" structure work?",
-      "answer": "Applications are open, but selection is strict. We limit active projects to maintain absolute focus on every framework."
+      "question": "Do I need any technical knowledge?",
+      "answer": "No. The seminars and private sessions are designed for founders and makers without a technical background. What matters most is knowing your own work well."
     },
     {
-      "question": "What is the standard timeline for an engagement?",
-      "answer": "Most engagements run between 4 and 8 weeks, depending on scope. Timelines are agreed upon before work begins."
+      "question": "How long does an advisory project take?",
+      "answer": "Most advisory projects run between four and eight weeks, depending on scope. The timeline is agreed before the work begins."
+    },
+    {
+      "question": "Where do the sessions take place?",
+      "answer": "Seminars are held online on Microsoft Teams. Advisory meetings and private sessions are usually online as well, so they can be joined from anywhere."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "Seminar prices are listed on each event page. For advisory work and private sessions, the fee is shared after a first conversation, once the scope is clear."
+    },
+    {
+      "question": "Can you speak at our university or organisation?",
+      "answer": "Yes. Talks and guest lectures can be arranged on topics such as taste, visual culture and the role of human judgement in AI. Please write through the contact form."
+    },
+    {
+      "question": "How many clients does the studio work with?",
+      "answer": "The studio takes on a small number of advisory projects at a time, so each one receives careful attention."
     }
   ],
   "hero_description": "",
