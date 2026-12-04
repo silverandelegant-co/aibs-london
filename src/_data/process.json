@@ -1,16 +1,26 @@
 {
-  "label": "Engagement Protocol",
+  "label": "How We Work",
   "heading": "The Process",
   "steps": [
     {
       "num": "01",
-      "title": "Application & Alignment",
-      "description": "We review applications to confirm mutual alignment before proceeding."
+      "title": "A First Conversation",
+      "description": "A short call to understand your business, what you would like to achieve and whether the studio is the right fit."
     },
     {
       "num": "02",
-      "title": "Framework Design",
-      "description": "We audit your brand logic and build a custom framework from scratch. No templates."
+      "title": "Understanding the Brand",
+      "description": "We look closely at what makes your work particular: its story, its voice and its visual language. Everything that follows is built on this, not on a template."
+    },
+    {
+      "num": "03",
+      "title": "Working Together",
+      "description": "Through advisory sessions or private lessons, we shape a clear way of using AI that fits your brand and your pace."
+    },
+    {
+      "num": "04",
+      "title": "Your Own Way of Working",
+      "description": "By the end, you have the understanding and the habits to continue on your own, with judgement and confidence."
     }
   ]
 }
