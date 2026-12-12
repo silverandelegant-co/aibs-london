@@ -20,6 +20,7 @@
         { name: 'social_proof', label: 'Sosyal Kanıt (Social Proof)', path: 'src/_data/social_proof.json', type: 'single_object', data: {}, sha: '', dirty: false },
         { name: 'faq', label: 'Sıkça Sorulan Sorular', path: 'src/_data/faq.json', type: 'single_object', data: {}, sha: '', dirty: false },
         { name: 'work', label: 'Vaka Çalışması (Work)', path: 'src/_data/work.json', type: 'single_object', data: {}, sha: '', dirty: false },
+        { name: 'about', label: 'Hakkında (About)', path: 'src/_data/about.json', type: 'single_object', data: {}, sha: '', dirty: false },
         { name: 'privacy', label: 'Gizlilik Politikası (Privacy)', path: 'src/_data/privacy.json', type: 'single_object', data: {}, sha: '', dirty: false },
         { name: 'terms', label: 'Kullanım Koşulları (Terms)', path: 'src/_data/terms.json', type: 'single_object', data: {}, sha: '', dirty: false }
       ],
@@ -341,6 +342,8 @@
                     image5: "/assets/work/work5.jpg",
                     image5_caption: "Model showcase of structural jewellery on the LFW runway, London."
                   };
+                } else if (cat.name === 'about') {
+                  cat.data = { page_title: "About | AI Business Studio London", label: "About", heading: "About the Studio", body: "AI Business Studio London helps founders and leaders bring clarity to how they use AI in their business." };
                 } else if (cat.name === 'privacy') {
                   cat.data = {
                     page_title: "Privacy Policy — AI Business Studio London",

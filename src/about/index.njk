@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: "{{ about.page_title | default('About | AI Business Studio London') }}"
+permalink: "/about/index.html"
+---
+
+<section class="section" style="padding: 10rem 0 6rem;">
+  <div class="container" style="max-width: 800px; margin: 0 auto;">
+    <span class="label reveal">{{ about.label | default('About') }}</span>
+    <h1 class="reveal reveal-delay-1" style="font-family: var(--font-serif); font-size: clamp(2rem, 4vw, 3rem); font-weight: 300; margin-bottom: 3rem;">{{ about.heading | default('About') }}</h1>
+
+    <div class="reveal reveal-delay-2" style="font-family: var(--font-sans); font-size: 0.95rem; color: var(--c-muted); line-height: 1.8;">
+      <div class="legal-content">
+        {{ about.body | markdown | safe }}
+      </div>
+    </div>
+  </div>
+</section>
